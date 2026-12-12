@@ -1,0 +1,35 @@
+# Sous-dépôts Git indépendants (chacun a son propre .git et son remote GitHub)
+/clavicore/
+/zmk-config-itemMXdeux/
+
+# État local Kilo / Agent Manager (seule la config .kilo/agent, command, skill, setup-script est versionnée)
+/.kilo/worktrees/
+/.kilo/agent-manager.json
+
+# Python (bridge / scripts)
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Rust (si bridge est écrit en Rust)
+/bridge/target/
+
+# Sorties générées LilyPond (supprimer ces lignes si tu veux versionner les PDF/MIDI)
+/lilypond/**/*.pdf
+/lilypond/**/*.midi
+/lilypond/**/*.mid
+/lilypond/**/*.ps
+
+# Fichiers temporaires / OS
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store
