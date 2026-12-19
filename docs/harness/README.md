@@ -36,7 +36,7 @@ renvoie-y (source unique).
 - **Gabarit d'ADR** : `docs/harness/adr-template.md`.
 - **Configuration Kilo** : `kilo.json` (si présent) ; agents `.kilo/agent/`,
   commandes `.kilo/command/`, skills `.kilo/skill/`.
-- **Initialisation des worktrees** : `.kilo/setup-script.ps1`.
+- **Initialisation des worktrees** : `.kilo/setup-script.ps1` (PowerShell ; poste Windows uniquement, pas d'équivalent Linux versionné à ce jour).
 
 ## Règles de propriété
 

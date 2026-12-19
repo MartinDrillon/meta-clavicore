@@ -29,7 +29,7 @@ recalcule le niveau depuis le diff du ou des dépôts touchés).
   **GitHub Actions** au push de `zmk-config-itemMXdeux/` : le Validateur le
   rappelle explicitement comme vérification restant à faire au push/flash.
 
-## 3. Scope `@bridge` (`bridge/`, diff dans le dépôt racine `MetaClavicore/`)
+## 3. Scope `@bridge` (`bridge/`, diff via `git -C bridge diff`)
 
 | Niveau | Déclencheur (contenu du diff) | Ce que fait le Validateur |
 |---|---|---|
@@ -37,7 +37,7 @@ recalcule le niveau depuis le diff du ou des dépôts touchés).
 | **N1** | Logique compagnon PC (sous-couches, mode nomade MIDI, affichage, émulation BÉPO, parsing `keymap.c`). | Tests unitaires hôte complets de `bridge/` + **test de cohérence automatique** contre `clavicore/firmware/clavier/src/keymap.c` et `zmk-config-itemMXdeux/config/diteMX.keymap`. |
 | **N2** | Modification du protocole Raw HID côté hôte ou de la table géométrique fixe `0..45 ↔ 1..84`. | N1 + **liste courte de tests manuels** sur matériel réel (iteMX2 + Clavicore branché en USB Raw HID) à faire par l'humain. |
 
-## 4. Scope `@lilypond` (`lilypond/`, diff dans le dépôt racine `MetaClavicore/`)
+## 4. Scope `@lilypond` (`lilypond/`, diff via `git -C lilypond diff`)
 
 | Niveau | Déclencheur (contenu du diff) | Ce que fait le Validateur |
 |---|---|---|

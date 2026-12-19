@@ -1,7 +1,6 @@
 # Scope `@bridge` — Compagnon PC Windows
 
-Dossier : `bridge/` *(versionné dans le dépôt racine `MetaClavicore/`, vide au
-démarrage)*.
+Dossier : `bridge/` *(dépôt Git indépendant, ignoré par `.gitignore` racine — commandes Git via `git -C bridge ...` ; remote `MartinDrillon/bridge-.git`)*.
 
 ## Contexte et rôle
 

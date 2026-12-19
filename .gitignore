@@ -1,6 +1,8 @@
 # Sous-dépôts Git indépendants (chacun a son propre .git et son remote GitHub)
 /clavicore/
 /zmk-config-itemMXdeux/
+/bridge/
+/lilypond/
 
 # État local Kilo / Agent Manager (seule la config .kilo/agent, command, skill, setup-script est versionnée)
 /.kilo/worktrees/
@@ -26,6 +28,9 @@ build/
 /lilypond/**/*.midi
 /lilypond/**/*.mid
 /lilypond/**/*.ps
+
+# Fichiers de debug MIDI à la racine
+dbg_allemande*.mid
 
 # Fichiers temporaires / OS
 *.log

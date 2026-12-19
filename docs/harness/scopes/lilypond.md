@@ -1,7 +1,6 @@
 # Scope `@lilypond` — Génération d'annotations `\lyricmode` sur partitions
 
-Dossier : `lilypond/` *(versionné dans le dépôt racine `MetaClavicore/`, vide au
-démarrage — objectif long terme à couplage léger)*.
+Dossier : `lilypond/` *(dépôt Git indépendant, ignoré par `.gitignore` racine — commandes Git via `git -C lilypond ...` ; remote `MartinDrillon/lilycore.git` — objectif long terme à couplage léger)*.
 
 ## Contexte et rôle
 

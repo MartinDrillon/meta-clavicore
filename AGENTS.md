@@ -21,8 +21,8 @@ dans ZMK, zéro BÉPO en C dans le Clavicore) ;
 |---|---|---|---|
 | `@clavicore` | `clavicore/` | clone indépendant (`git -C clavicore`) | `docs/harness/scopes/clavicore.md` |
 | `@zmk` | `zmk-config-itemMXdeux/` | clone indépendant (`git -C zmk-config-itemMXdeux`) | `docs/harness/scopes/zmk.md` |
-| `@bridge` | `bridge/` | dépôt racine `MetaClavicore/` | `docs/harness/scopes/bridge.md` |
-| `@lilypond` | `lilypond/` | dépôt racine `MetaClavicore/` | `docs/harness/scopes/lilypond.md` |
+| `@bridge` | `bridge/` | clone indépendant (`git -C bridge`) | `docs/harness/scopes/bridge.md` |
+| `@lilypond` | `lilypond/` | clone indépendant (`git -C lilypond`) | `docs/harness/scopes/lilypond.md` |
 
 **Obligatoire** : dès qu'une tâche touche `clavicore/` ou un contrat lié, lis
 `docs/harness/scopes/clavicore.md` **avant toute action** — il porte les **6
